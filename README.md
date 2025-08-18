@@ -35,7 +35,7 @@
   - 일정은 분산되고 마감 주기는 짧음 → 준비 과정에서 불확실성 증가
 
 - **(2) 구직자의 면접 준비 심리적 부담 증가**
-  <img width="622" height="523" alt="image" src="https://github.com/user-attachments/assets/2f5a31df-e86c-4d52-8a21-465ba2137d7c" />
+  <img width="300" alt="image" src="https://github.com/user-attachments/assets/2f5a31df-e86c-4d52-8a21-465ba2137d7c" />
   ![원문 보기 | 대졸 미취업 청년의 취업준비 잠재계층 유형과 영향 요인](https://www.kihasa.re.kr/hswr/v.44/3/359/%EB%8C%80%EC%A1%B8+%EB%AF%B8%EC%B7%A8%EC%97%85+%EC%B2%AD%EB%85%84%EC%9D%98+%EC%B7%A8%EC%97%85%EC%A4%80%EB%B9%84+%EC%9E%A0%EC%9E%AC%EA%B3%84%EC%B8%B5+%EC%9C%A0%ED%98%95%EA%B3%BC+%EC%98%81%ED%96%A5+%EC%9A%94%EC%9D%B8+%EA%B1%B0%EC%A3%BC%EC%A7%80%EC%97%AD%EC%97%90+%EB%94%B0%EB%A5%B8+%EC%B0%A8%EC%9D%B4%EB%A5%BC+%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C#body-section-5)
   - 전체 미취업 청년 분석: ‘정체형’은 연령↑, 자아존중감↑, 자기효능감↓일수록 비율 높음  
   - 준비 미흡, 불안, 자존감 저하 → 구직단념·심리적/신체적 문제 확산 → **체계적 준비 필요**
