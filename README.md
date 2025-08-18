@@ -204,12 +204,48 @@
 <img width="10884" height="4068" alt="image" src="https://github.com/user-attachments/assets/f7011f38-f08e-4215-a1a8-87d9ced430ae" />
 
 
+## 7. 시스템 아키텍처 및 실행 계획
 
-## 3. 프로젝트 주제
-**[취준생의 채용을 돕는 일정 관리 자동화 서비스]**
-- 목표: **ㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇㅇ**
+**7.1 High-Level Architecture**
 
-## 4. 문제 정의 및 목적
-- ㅇㅇㅇㅇㅇㅇㅇㅇㅇ
-- ㅇㅇㅇㅇㅇㅇㅇㅇㅇ
-- ㅇㅇㅇㅇㅇㅇㅇㅇㅇ
+| 계층 (Layer) | 설명 |
+| --- | --- |
+| **① Frontend (Client Layer)** | 사용자 웹/앱 인터페이스 (Next.js + React)<br>대시보드, 파이프라인, 모의면접 등 사용자 상호작용 UI |
+| **② Backend (Application Layer)** | 비즈니스 로직 담당<br>마이크로서비스 구조로 독립 개발·배포 가능, API Gateway 통해 통합 관리 |
+| **③ AI Service Layer** | Polavia의 핵심 지능 계층<br>LLM/NLP, 추천 엔진, 데이터 분석 모델 포함 |
+| **④ Data & Infrastructure Layer** | 데이터 저장·검색 및 인프라 운영 지원<br>RDB, Vector DB, NoSQL + 클라우드·DevOps 기반 |
+
+
+**7.2 Backend Architecture (마이크로서비스 기반)**
+
+| 서비스 | 담당 기능 | 역할 |
+| --- | --- | --- |
+| **① User Service** | 온보딩, 마이페이지 | 인증/프로필 관리, 구독·결제, 개인 설정 관리 |
+| **② Pipeline Service** | 파이프라인 관리 | 채용 공고, 지원 단계(칸반), 일정 관리, URL 파싱 |
+| **③ Prep & Review Service (핵심)** | 면접 준비(DSDM), 면접 복기 | 로드맵 생성, Q&A 관리, 모의면접, 복기 데이터 처리, 개선 루틴 제공 |
+| **④ Notification Service** | 알림 | 이메일/앱 푸시 발송, 스케줄 관리 |
+| **⑤ API Gateway** | 통합 진입점 | 모든 요청 수신, 인증·라우팅 담당 |
+
+
+**7.3. AI Service Layer**
+
+| 구성요소 | 필요 기술 | 적용 기능 |
+| --- | --- | --- |
+| **① NLP Core** | LLM (GPT-4, Gemini), LangChain/LlamaIndex | JD·이력서 분석, 예상 질문 생성, 답변 분석(STAR), 웹 파싱 |
+| **② Recommendation Engine** | 협업 필터링, 콘텐츠 기반 필터링 | 맞춤 로드맵 추천, 개인 개선 루틴 제안 |
+| **③ Data Analytics & Insights** | D3.js, Chart.js, 통계 분석 | 질문 적중률/답변 완성도 시각화, 복기 데이터 기반 인사이트 제공 |
+
+**7.4 Data & Infrastructure Layer**
+- **데이터베이스 구성**
+  - RDB (관계형 DB): 사용자/구독/일정 관리  
+  - Vector DB: 문서 임베딩, 의미 검색  
+  - NoSQL: 로그, 알림 이벤트 처리  
+
+- **인프라 및 운영**
+  - 클라우드 기반 (AWS/GCP/Azure)  
+  - 컨테이너 오케스트레이션: Kubernetes  
+  - CI/CD: GitHub Actions, ArgoCD  
+  - 모니터링: Prometheus, Grafana  
+
+
+
